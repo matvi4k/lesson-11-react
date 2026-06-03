@@ -1,0 +1,10 @@
+[
+  { "id": "id-1", "text": "Вивчити основі React", "completed": true },
+  {
+    "id": "id-2",
+    "text": "Розібратись с React Router",
+    "completed": false
+  },
+  { "id": "id-3", "text": "Привикнут к Redux", "completed": false },
+  { "id": "id-4", "text": "Вибробувати React Hooks", "completed": true }
+]
